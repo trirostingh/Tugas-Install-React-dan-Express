@@ -1,0 +1,75 @@
+Microsoft Windows [Version 10.0.26100.6584]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\lenovo>cd documents
+
+C:\Users\lenovo\Documents>cd proyek_baru
+
+C:\Users\lenovo\Documents\proyek_baru>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 3652-AC24
+
+ Directory of C:\Users\lenovo\Documents\proyek_baru
+
+09/08/2025  23:03    <DIR>          .
+09/10/2025  11:06    <DIR>          ..
+09/08/2025  23:07    <DIR>          client
+09/10/2025  11:01    <DIR>          server
+               0 File(s)              0 bytes
+               4 Dir(s)  924,823,506,944 bytes free
+
+C:\Users\lenovo\Documents\proyek_baru>cd client
+
+C:\Users\lenovo\Documents\proyek_baru\client>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 3652-AC24
+
+ Directory of C:\Users\lenovo\Documents\proyek_baru\client
+
+09/08/2025  23:07    <DIR>          .
+09/08/2025  23:03    <DIR>          ..
+09/08/2025  22:58               253 .gitignore
+09/08/2025  22:58               763 eslint.config.js
+09/08/2025  22:58               361 index.html
+09/08/2025  23:07    <DIR>          node_modules
+09/08/2025  23:13            95,586 package-lock.json
+09/08/2025  23:05               603 package.json
+09/08/2025  23:05    <DIR>          public
+09/08/2025  22:58               856 README.md
+09/08/2025  23:05    <DIR>          src
+09/08/2025  22:58               161 vite.config.js
+               7 File(s)         98,583 bytes
+               5 Dir(s)  924,823,441,408 bytes free
+
+C:\Users\lenovo\Documents\proyek_baru\client>npm list react
+client@0.0.0 C:\Users\lenovo\Documents\proyek_baru\client
++-- react-dom@19.1.1
+| `-- react@19.1.1 deduped
+`-- react@19.1.1
+
+
+C:\Users\lenovo\Documents\proyek_baru\client>cd..
+
+C:\Users\lenovo\Documents\proyek_baru>cd server
+
+C:\Users\lenovo\Documents\proyek_baru\server>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 3652-AC24
+
+ Directory of C:\Users\lenovo\Documents\proyek_baru\server
+
+09/10/2025  11:01    <DIR>          .
+09/08/2025  23:03    <DIR>          ..
+09/10/2025  10:52    <DIR>          node_modules
+09/08/2025  22:41            29,579 package-lock.json
+09/08/2025  22:41               291 package.json
+09/10/2025  11:11               448 server.js
+               3 File(s)         30,318 bytes
+               3 Dir(s)  924,823,281,664 bytes free
+
+C:\Users\lenovo\Documents\proyek_baru\server>npm list express
+server@1.0.0 C:\Users\lenovo\Documents\proyek_baru\server
+`-- express@5.1.0
+
+
+C:\Users\lenovo\Documents\proyek_baru\server>
